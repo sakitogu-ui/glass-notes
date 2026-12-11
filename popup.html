@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>提醒</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  html, body { padding: 0; }
+  .glass { border-radius: 18px; }
+  .pop { padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 10px; height: 100%; }
+  .pop .tag { font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  .pop .msg { font-size: 16px; line-height: 1.4; color: var(--ink); user-select: text; }
+  .pop .row { display: flex; gap: 8px; margin-top: auto; }
+  .pop button {
+    flex: 1; height: 36px; border-radius: 10px; cursor: pointer; font-size: 12.5px;
+    border: 1px solid rgba(23,25,31,.16); background: #fff; color: var(--ink);
+  }
+  .pop button.primary { background: var(--mint); color: #14532d; border: 1px solid rgba(46,158,85,.5); font-weight: 700; }
+  .pop button:hover { filter: brightness(1.08); }
+</style>
+</head>
+<body>
+  <div class="glass">
+    <div class="pop">
+      <div class="tag">到点了</div>
+      <div class="msg" id="msg">—</div>
+      <div class="row">
+        <button class="primary" id="done">完成</button>
+        <button id="snooze">10 分钟后再提醒</button>
+        <button id="dismiss">知道了</button>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

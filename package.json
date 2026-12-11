@@ -1,0 +1,21 @@
+{
+  "name": "glass-notes",
+  "version": "1.0.0",
+  "description": "Windows desktop sticky notes with todos, due reminders and edge auto-hide",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "windows",
+    "sticky-notes",
+    "todo",
+    "reminder"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.4.11"
+  }
+}
